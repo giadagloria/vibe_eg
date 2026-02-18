@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Page Title</title>
+    <style>
+        @font-face {
+            font-family: 'Rocline';
+            src: url('./RoclinePersonalUseOnly-Regular.ttf') format('truetype');
+        }
+        @font-face {
+            font-family: 'Garet';
+            src: url('./Garet-Book.ttf') format('truetype');
+        }
+
+        body {
+            margin: 0;
+        }
+
+        p {
+            color: rgb(235, 200, 118);
+            font-family: 'Garet', sans-serif;
+            height: 70px;
+        }
+
+        header {
+            display: block;
+            padding: 15px 20px;
+            background-color: white;
+            text-shadow: 2px 2px 5px #173810;
+        }
+
+        .header-logo {
+            height: 60px;
+            width: auto;
+        }
+
+        main {
+            background-color: #ffffff;
+        }
+
+        footer {
+            background-color: white;
+            text-align: center;
+            padding: 20px;
+        }
+
+        footer p {
+            color: #173810;
+        }
+
+        .footer-logo {
+            height: 60px;
+            width: auto;
+            display: block;
+            margin: 0 auto 10px;
+        }
+
+        .hero {
+            position: relative;
+            width: 100%;
+            min-height: 400px;
+            background-image: url('images/AdobeStock_645172533.jpeg');
+            background-size: cover;
+            background-position: center 16.67%;
+            background-attachment: fixed;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .hero-text {
+            color: #ffffff;
+            font-size: 2.5em;
+            font-weight: bold;
+            text-align: center;
+            font-family: 'Rocline', sans-serif;
+            text-shadow: 4px 4px 10px #173810;
+        }
+
+        .gallery {
+            padding: 40px 20px;
+            background-color: #173810;
+        }
+
+        .gallery h2 {
+            text-align: center;
+            font-family: 'Rocline', sans-serif;
+            margin-bottom: 30px;
+            color: white;
+            font-size: 2.5em;
+        }
+
+        .gallery-container {
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+            flex-wrap: wrap;
+        }
+
+        .gallery-item {
+            text-align: center;
+            flex: 0 1 250px;
+        }
+
+        .gallery-item img {
+            width: 100%;
+            height: auto;
+            margin-bottom: 10px;
+        }
+
+        .gallery-item p {
+            color: white;
+            margin: 0;
+        }
+
+        .final-section {
+            display: flex;
+            align-items: center;
+            padding: 40px 20px;
+            background-color: #173810;
+            gap: 40px;
+        }
+
+        .final-section-content {
+            flex: 0 0 50%;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: flex-start;
+        }
+
+        .final-section h2 {
+            font-family: 'Rocline', sans-serif;
+            text-align: left;
+            color: white;
+            margin-bottom: 20px;
+            font-size: 2.5em;
+        }
+
+        .final-section-button {
+            padding: 12px 25px;
+            font-size: 1.2em;
+            background-color: white;
+            color: #173810;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        .final-section-button:hover {
+            background-color: #f0f0f0;
+        }
+
+        .final-section-image {
+            flex: 1;
+        }
+
+        .final-section-image img {
+            width: 100%;
+            height: auto;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <img src="images/VIBElogo.png" alt="VIBE Yoga Studio Logo" class="header-logo">
+    </header>
+
+    <section class="hero">
+        <div class="hero-text">Find your balance.<br>Feel your vibe.</div>
+    </section>
+
+    <section class="gallery">
+        <h2>Choose your vibe</h2>
+        <div class="gallery-container">
+            <div class="gallery-item">
+                <img src="images/AdobeStock_294043521.jpeg" alt="Power Vinyasa yoga class">
+                <p>Power vinyasa</p>
+            </div>
+            <div class="gallery-item">
+                <img src="images/AdobeStock_422442758.jpeg" alt="Heated flow yoga session">
+                <p>Heated flow</p>
+            </div>
+            <div class="gallery-item">
+                <img src="images/AdobeStock_433889866.jpeg" alt="Pilates workout session">
+                <p>Pilates</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="final-section">
+        <div class="final-section-content">
+            <h2>Heated energy.<br> Balanced body. <br>Total vibe.</h2>
+            <button class="final-section-button">Join us today</button>
+        </div>
+        <div class="final-section-image">
+            <img src="images/AdobeStock_373872291.jpeg" alt="Yoga class in studio">
+        </div>
+    </section>
+
+    <footer>
+        <img src="images/VIBElogo.png" alt="VIBE Yoga Studio Logo" class="footer-logo">
+        <p>
+            401-555-1234<br>
+            vibe_eastgreenwich@gmail.com<br>
+            35 Main street, East Greenwich, RI 02818<br><br>
+            &copy; My Website. All rights reserved.
+        </p>
+    </footer>
+</body>
+</html>
